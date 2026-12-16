@@ -10,7 +10,7 @@ Körfez / Kocaeli'deki **Orçun Aktaş Hair Stüdyo** için hazırlanmış tek s
 - **Hizmetler:** Saç kesimi, sakal, saç + sakal, çocuk kesimi, damat tıraşı, özel cilt bakımı ve eve hizmet.
 - **Stüdyo bölümü:** Sıcak amber ışık ve kemer aynalar. Sitenin renkleri de bu duvardan alındı.
 - **Google yorumları:** 4,9 puan özeti, yıldız dağılımı ve kayan yorum kartları.
-- **"Bilmeniz gerekenler" bölümü:** Çalışma saatleri, adres ve sık sorulan sorular.
+- **"Bilmeniz gerekenler" bölümü:** Çalışma saatleri, randevu, ödeme (kredi kartı geçmiyor), park, eve hizmet ve adres.
 - **Tek dokunuşla randevu:** WhatsApp, telefon ve Google Haritalar bağlantıları.
 - **Mobil öncelikli:** Telefonda rahat okunan, hızlı açılan tek sayfa.
 
