@@ -9,6 +9,7 @@ Körfez / Kocaeli'deki **Orçun Aktaş Hair Stüdyo** için hazırlanmış tek s
 - **Stüdyodan çekilmiş gerçek işler.** Fade kesim ve cilt bakımı videoları, kaydırınca kendiliğinden oynar.
 - **Hizmetler:** Saç kesimi, sakal, saç + sakal, çocuk kesimi, damat tıraşı, özel cilt bakımı ve eve hizmet.
 - **Stüdyo bölümü:** Sıcak amber ışık ve kemer aynalar. Sitenin renkleri de bu duvardan alındı.
+- **Bekleme alanı ve ürünler:** PlayStation köşesi ve satıştaki saç, sakal, yüz ürünleri vitrini.
 - **Google yorumları:** 4,9 puan özeti, yıldız dağılımı ve kayan yorum kartları.
 - **"Bilmeniz gerekenler" bölümü:** Çalışma saatleri, randevu, ödeme (kredi kartı geçmiyor), park, eve hizmet ve adres.
 - **Tek dokunuşla randevu:** WhatsApp, telefon ve Google Haritalar bağlantıları.
@@ -29,7 +30,8 @@ Körfez / Kocaeli'deki **Orçun Aktaş Hair Stüdyo** için hazırlanmış tek s
 └── media/
     ├── fade.mp4, fade-poster.jpg, fade-son.jpg
     ├── cilt.mp4, cilt-poster.jpg
-    └── studyo-1.jpg, studyo-2.jpg
+    ├── studyo-1.jpg, studyo-2.jpg
+    └── bekleme.jpg, playstation.jpg, urunler.jpg
 ```
 
 ## Yerelde çalıştırma
